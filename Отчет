@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Биздин Продукциялар</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="products-section">
+        <h2 class="section-title">Биздин мыкты өнүмдөр</h2>
+        <p class="section-subtitle">Өзүңүзгө жаккан эң жогорку сапаттагы продуктту тандаңыз</p>
+
+        <div class="products-container">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60" alt="Продукт 1">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Зымсыз Кулакчын (Premium)</h3>
+                    <p class="product-desc">Ызы-чууну басуучу функциясы жана таза үнү менен премиум класс.</p>
+                    <div class="product-price-row">
+                        <span class="price">$149</span>
+                        <button class="buy-btn">Сатып алуу</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card highlighted">
+                <span class="badge">Популярдуу</span>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60" alt="Продукт 2">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Смарт Саат X-200</h3>
+                    <p class="product-desc">Сиздин ден соолугуңузду жана активдүүлүгүңүздү көзөмөлдөгөн акылдуу саат.</p>
+                    <div class="product-price-row">
+                        <span class="price">$199</span>
+                        <button class="buy-btn">Сатып алуу</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500&auto=format&fit=crop&q=60" alt="Продукт 3">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ретро Фотоаппарат</h3>
+                    <p class="product-desc">Жарык маанайды жана унутулгус көз ирмемдерди сактап калуу үчүн сонун тандап алуу.</p>
+                    <div class="product-price-row">
+                        <span class="price">$299</span>
+                        <button class="buy-btn">Сатып алуу</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
